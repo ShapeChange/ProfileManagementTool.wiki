@@ -22,4 +22,4 @@ If you do that, make sure to create a database and an according user with write 
 2. Unzip the archive to a directory of your choice, e.g. "C:\Program Files".
 3. Open a command prompt with administrative rights and go to the installed directory, e.g. "C:\Program Files\pmt".
 4. To install the application as a Windows Service, run "node install-service.js". If instead you just want to temporarily run the application from the command line, run "node src/server/server.js". Either way the ProfileManagementTool should now be running on port 80. 
-5. Open http://localhost in a web browser, if the browser is running on the same machine, or http://hostname-of-pmt-machine otherwise. 
+5. Open http://localhost in a web browser if the browser is running on the same machine, or http://hostname-of-pmt-machine otherwise. 
